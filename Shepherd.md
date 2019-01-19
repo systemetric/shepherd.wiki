@@ -1,0 +1,1 @@
+Shepherd is responsible for handling code uploading and running. Shepherd also includes the new editor, and a strip down version of the docs to be included on the Pi.
