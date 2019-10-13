@@ -6,9 +6,10 @@ To update the docs
     * `git clone https://github.com/systemetric/robocon-website`
     * `git clone https://github.com/systemetric/shepherd` (note must have an account which is a member of systemetric organsiation and has access to the shepherd). 
 * Update shepherd with the lastest docs: 
-     * `cp robocon-website/docs/ shepherd/persistant_shepherd/blueprints/staticsroutes/docs/ -r`
+     * `cp robocon-website/docs/ shepherd2/sheepsrc/docs/ -r`
 * Compile the docs
     * `cd shepherd2/sheepsrc/`
+    * `sudo apt-get install npm`
     * `npm install`
     * `npm vuepress:update`
     * `npm vuepress:build`
