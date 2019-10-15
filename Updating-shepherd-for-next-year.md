@@ -11,7 +11,7 @@ To update the docs
     * `cd shepherd2/sheepsrc/`
     * `sudo apt-get install npm`
     * `npm install`
-    * `npm vuepress:update`
-    * `npm vuepress:build`
+    * `npm run vuepress:update`
+    * `npm run vuepress:build`
 
 This should create a built version of the docs in `shepherd/blueprints/staticroutes/docs`.
