@@ -1,4 +1,7 @@
-This page is intened to give instructions on how to update shepherd from year to year.
+This page is interned to give instructions on how to update shepherd from year to year.
+
+If you are running Windows you will need to have Visual Studio 2017 or latter installed.
+On Unix you need `make` and `gcc`.
 
 To update the docs
 * Open a terminal on a machine with accesss to the internet
