@@ -2,7 +2,7 @@ This page is interned to give instructions on how to updating shepherd and sheep
 
 # Required installs
 
-The bellow can be installed using `apt-get` or `chocolately`.
+The bellow can be installed using `apt-get` or `chocolately` if you are on windows.
  * A C compiler the bellow have been tested:
       * `gcc 7.5.0` has been tested to work (earlier versions probably do as well)
       * Visual Studio 2017 (earlier versions will not work)
