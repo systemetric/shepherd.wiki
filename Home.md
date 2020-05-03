@@ -4,6 +4,8 @@ Shepherd is the code management system used on the RoboCon brains. For more
 infomation about how to use it see
 [here](https://hr-robocon.org/docs/connecting.html).
 
+For information about how to develop see [here](https://github.com/systemetric/shepherd/wiki/Tool's-required-for-updating)
+
 ## Shepherd itself
 
 Shepherd is effectively a rewrite of Student Robotics' [Herdsman][],
