@@ -10,7 +10,7 @@ This page is interned to give instructions on how to updating shepherd and sheep
      * Pip 19 is the only tested version
  * Node:
      * Sheep is developed against node version `8.1.0`
-     * Other versions may work `12.16.3` has been tested and fails
+     * Other versions may work; `12.16.3` has been tested and fails
      * You may find managing multiple node installs easiest with a tool like [nvm](https://github.com/nvm-sh/nvm). Once installed set the node version to 8.1.0 by running `nvm use 8.1.0`
 
 Optionally some people prefer `yarn` to `npm`. You already know if that's you.
