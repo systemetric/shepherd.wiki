@@ -1,4 +1,4 @@
-This page is interned to give instructions on how to update shepherd/sheep from year to year.
+This page is interned to give instructions on how to updating shepherd and sheep.
 
 # Required installs
 
