@@ -38,6 +38,8 @@ This should create a built version of the docs in `shepherd/blueprints/staticrou
 
 If you edit any of the files in `shepherd/sheepsrc` you will need to recompile it to its minified form which can be run in the browser, the compiled output is put in `shepherd/blueprints/staticroutes/editor/`.
 
+Note you will likely need to increase your swap space to more than 1GB if doing this on a Pi.
+
  * `sheepsrc> npm run build`
 
 Please run this command *before* committing to master so anyone who clones Shepherd can run it out of the box with your code changes.
