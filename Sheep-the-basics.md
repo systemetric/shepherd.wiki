@@ -24,3 +24,8 @@ robot API:
 
 Shepherd was extended with `shepherd\blueprints\editor\__init__.py` to provide
 the ability to save and load files stored on the BrainBox.
+
+# TO DOCUMENT
+
+The PYLS
+How to update blockly with new blocks
