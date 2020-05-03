@@ -45,6 +45,8 @@ Hot reload is supported for development using.
 
  * `sheepsrc> npm run start`
 
+If you are developing just sheep things you may wish to use to use [mock-shepherd](https://github.com/systemetric/mock-shepherd) which lets you control the commands which shepherd is sending.
+
 
 # Running shepherd
 
