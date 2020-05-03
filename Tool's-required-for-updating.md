@@ -1,0 +1,56 @@
+This page is interned to give instructions on how to update shepherd/sheep from year to year.
+
+# Required installs
+
+ * A C compiler the bellow have been tested:
+      * `gcc 7.5.0` has been tested to work (earlier versions probably do as well)
+      * Visual Studio 2017 (earlier versions will not work)
+ * `python 2.7`
+ * `pip`:
+     * Pip 19 is the only tested version
+ * Node:
+     * Sheep is developed against node version `8.1.0`
+     * Other versions may work `12.16.3` has been tested and fails
+     * You may find managing multiple node installs easiest with a tool like [nvm](https://github.com/nvm-sh/nvm). Once installed set the node version to 8.1.0 by running `nvm use 8.1.0`
+
+Optionally some people prefer `yarn` to `npm`. You already know if that's you.
+
+# Getting the latest shepherd code
+
+* Get the latest copy of the website and shepherd:
+    * `git clone https://github.com/systemetric/robocon-website`
+    * `git clone https://github.com/systemetric/shepherd` (note must have an account which is a member of systemetric organsiation and has access to the shepherd). 
+
+# Update the docs
+
+* Update shepherd with the lastest docs: 
+     * `cp robocon-website/docs/ shepherd/sheepsrc/docs/ -r`
+* Compile the docs:
+    * `cd shepherd/sheepsrc/`
+    * `shepherd/sheepsrc> npm install`
+    * `shepherd/sheepsrc> npm run vuepress:update`
+    * `shepherd/sheepsrc> npm run vuepress:build`
+
+This should create a built version of the docs in `shepherd/blueprints/staticroutes/docs`.
+
+# Update sheep with new code changes
+
+If you edit any of the files in `shepherd/sheepsrc` you will need to recompile it to its minified form which can be run in the browser, the compiled output is put in `shepherd/blueprints/staticroutes/editor/`.
+
+ * `sheepsrc> npm run build`
+
+Please run this command *before* committing to master so anyone who clones Shepherd can run it out of the box with your code changes.
+
+Hot reload is supported for development using.
+
+ * `sheepsrc> npm run start`
+
+
+# Running shepherd
+
+It is recommended to use `pipenv` to manage the python dependencies and `npm` to manage our JS (and its derivatives) dependencies if working on a PC however on a brain it is okay to just globally install everything using `pip`.
+
+* `/> sudo apt-get install pipenv`
+* `/> pipenv install`
+* `/> pipenv shell` to enter the shepherd virtual environment
+* `/> python app.py`
