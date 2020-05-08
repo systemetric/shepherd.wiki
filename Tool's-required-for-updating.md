@@ -14,7 +14,9 @@ The bellow can be installed using `apt-get` or `chocolately` if you are on windo
      * Other versions may work; `12.16.3` has been tested and fails
      * You may find managing multiple node installs easiest with a tool like [nvm](https://github.com/nvm-sh/nvm). Once installed set the node version to 8.1.0 by running `nvm use 8.1.0`
 
-Optionally some people prefer `yarn` to `npm`. You already know if that's you.
+Optionally:
+ * Effort has been put in to ensure that all of the dependencies at the correct versions are in the Pipfile. It is strongly recommended to use a python virtual enviroment for ease of install. I (Edwin Shepherd) personally like `pipenv`, getting using `pip install pipenv`. Remember to [add you python binaries to your path](https://stackoverflow.com/a/47111756/5006710).
+ * Some people prefer `yarn` to `npm`. You already know if that's you.
 
 # Getting the latest shepherd code
 
