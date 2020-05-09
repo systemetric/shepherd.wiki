@@ -6,7 +6,8 @@ The bellow can be installed using `apt-get` or `chocolately` if you are on windo
  * A C compiler the bellow have been tested:
       * `gcc 7.5.0` has been tested to work (earlier versions probably do as well)
       * Visual Studio 2017 (earlier versions will not work), `gcc` is not sufficient on Windows.
- * `python 2.7`
+ * `python 3.6.7`
+ * `python-dev 3.6.9` required by `ujson` a pip-package used by the `python-language-server`
  * `pip`:
      * Pip 19 is the only tested version
  * `node` (your install should also come with `npm`):
