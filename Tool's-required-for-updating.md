@@ -14,9 +14,10 @@ The bellow can be installed using `apt-get` or `chocolately` if you are on windo
      * Sheep is developed against node version `8.1.0`
      * Other versions may work; `12.16.3` has been tested and fails
      * You may find managing multiple node installs easiest with a tool like [nvm](https://github.com/nvm-sh/nvm). Once installed set the node version to 8.1.0 by running `nvm use 8.1.0`
+ * All of the dependencies at the correct versions are in the Pipfile. It is strongly recommended to use a python virtual environment for ease of install. I (Edwin Shepherd) personally like `pipenv`, getting using `pip install pipenv`. Remember to [add you python binaries to your path](https://stackoverflow.com/a/47111756/5006710). This **MUST** be installed using `pip` running under `python3` as we have `python3` modules. To install follow steps [here](https://pipenv-fork.readthedocs.io/en/latest/install.html). When working on raspbain I have needed to use the following command instead:
+ *  `python3 -m pip install --user pipenv`, and then add it to the path
 
-Optionally:
- * Effort has been put in to ensure that all of the dependencies at the correct versions are in the Pipfile. It is strongly recommended to use a python virtual enviroment for ease of install. I (Edwin Shepherd) personally like `pipenv`, getting using `pip install pipenv`. Remember to [add you python binaries to your path](https://stackoverflow.com/a/47111756/5006710).
+Optionally: 
  * Some people prefer `yarn` to `npm`. You already know if that's you.
 
 # Getting the latest shepherd code
@@ -58,7 +59,7 @@ If you are developing just sheep things you may wish to use to use [mock-shepher
 
 It is recommended to use `pipenv` to manage the python dependencies and `npm` to manage our JS (and its derivatives) dependencies if working on a PC however on a brain it is okay to just globally install everything using `pip`.
 
-* `/> sudo apt-get install pipenv`
 * `/> pipenv install`
+     * I found that with 1GB of swap space I just had enough on a RPi3B, you may need to increase yours if you are doing anything else in the background.
 * `/> pipenv shell` to enter the shepherd virtual environment
 * `/> python app.py`
