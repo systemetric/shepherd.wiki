@@ -2,7 +2,7 @@ This page is interned to give instructions on how to updating shepherd and sheep
 
 # Required installs
 
-The bellow can be installed using `apt-get` or `chocolately` if you are on windows.
+The bellow can be installed using `apt` or `chocolately` if you are on windows. It should be noted that currently (April 2020) `sheep` can only be built on `x86`, not all of the node modules have released Arm binaries.
  * A C compiler the bellow have been tested:
       * `gcc 7.5.0` has been tested to work (earlier versions probably do as well)
       * Visual Studio 2017 (earlier versions will not work), `gcc` is not sufficient on Windows.
